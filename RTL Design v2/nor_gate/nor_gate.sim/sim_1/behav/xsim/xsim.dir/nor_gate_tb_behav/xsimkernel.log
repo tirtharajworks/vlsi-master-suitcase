@@ -1,0 +1,7 @@
+Running: xsim.dir/nor_gate_tb_behav/xsimk.exe -simmode gui -wdb nor_gate_tb_behav.wdb -simrunnum 0 -socket 50805
+Design successfully loaded
+Design Loading Memory Usage: 18852 KB (Peak: 18852 KB)
+Design Loading CPU Usage: 92 ms
+Simulation completed
+Simulation Memory Usage: 19568 KB (Peak: 19568 KB)
+Simulation CPU Usage: 155 ms

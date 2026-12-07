@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+FAIL: test_a=0 test_b=0 test_y=1 Expected=1
+FAIL: test_a=0 test_b=1 test_y=0 Expected=0
+FAIL: test_a=1 test_b=0 test_y=0 Expected=0
+FAIL: test_a=1 test_b=1 test_y=0 Expected=0
+FAIL: 14 input test cases failed XX
+$finish called at time : 40 ns : File "C:/Users/tusha/nor_gate/nor_gate.srcs/sim_1/new/nor_gate_tb.v" Line 42
