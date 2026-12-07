@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+FAIL: test_a=0 test_b=1 test_y=0 Expected=1
+FAIL: test_a=1 test_b=0 test_y=0 Expected=1
+FAIL: 2 input test cases failed XX
+$finish called at time : 40 ns : File "C:/Users/tusha/or_gate/or_gate.srcs/sim_1/new/or_gate_tb.v" Line 44
